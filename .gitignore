@@ -1,0 +1,71 @@
+# Credentials and machine-local configuration
+.env
+.env.*
+!.env.example
+.envrc
+.venv/
+secrets/
+*.pem
+*.p12
+*.pfx
+*.key
+credentials.json
+.npmrc
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+venv/
+.coverage
+htmlcov/
+
+# Frontend and build output
+node_modules/
+.vite/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local application data and private media
+DCPC_Data/
+private/
+uploads/
+recordings/
+transcripts/
+exports/
+logs/
+pgdata/
+*.sqlite*
+*.db
+*.dump
+*.wav
+*.mp3
+*.m4a
+*.webm
+*.ogg
+*.gguf
+
+# Local governance and backup material
+00_Project_Control/
+03_Engineering_Handovers/
+04_Session_Checkpoints/
+07_Program_Notes/
+Program_Notes/
+backups/
+DCPC_HO-*
+CONTINUITY.json
+INCREMENTAL_HANDOVER.md
+*.zip
+*.bak
